@@ -16,7 +16,7 @@ dependencies = [
     "orjson==3.13.0",
     "pytz==2026.6",
     "pyyaml==6.0.4",
-    "sentry-sdk==2.75.0",
+    "sentry-sdk==3.0.1",
     "structlog==26.1.0",
     "taskcluster==117.0.0",
     "tenacity==9.2.1",
