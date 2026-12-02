@@ -354,7 +354,7 @@ requires-dist = [
     { name = "pyyaml", specifier = "==6.0.4" },
     { name = "sentry-sdk", specifier = "==2.75.0" },
     { name = "structlog", specifier = "==26.1.0" },
-    { name = "taskcluster", specifier = "==117.0.0" },
+    { name = "taskcluster", specifier = "==117.2.0" },
     { name = "tenacity", specifier = "==9.2.1" },
     { name = "tqdm", specifier = "==4.70.1" },
 ]
@@ -1321,7 +1321,7 @@ wheels = [
 
 [[package]]
 name = "taskcluster"
-version = "117.0.0"
+version = "117.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -1332,9 +1332,9 @@ dependencies = [
     { name = "slugid" },
     { name = "taskcluster-urls" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e2/e3/f4213398b0a635a1946b877ae34a2c496509e1239a2b18b786743186a34a/taskcluster-117.0.0.tar.gz", hash = "sha256:31114d80d7c755dbca04b4b0efba704e0a58a21453eba8657bccd0b1ed34bf8d", size = 292204, upload-time = "2026-11-18T20:31:19.771Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e6/94/95843cb8bcd0ae53b1361b8c532bd10325628107f10a6a44b1023d1f6201/taskcluster-117.2.0.tar.gz", hash = "sha256:fc372220963d6b08427c5b589d92dbac9aba8061d0379d0531aafdb0bd4578af", size = 292202, upload-time = "2026-11-26T10:15:22.766Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/04/84/99bf47556ed76742add9f6c51d5c20c9582d1b24f9cfcb901547fa8fbd71/taskcluster-117.0.0-py3-none-any.whl", hash = "sha256:8660f989056315690682b47ace1391e9d952c9221d1cbbdc969b0a0c45ab39f8", size = 152457, upload-time = "2026-11-18T20:31:18.665Z" },
+    { url = "https://files.pythonhosted.org/packages/23/33/9dc427a0a7631b0432553ab422f7c19e26b59ff90f0b55b932a53f2f7abb/taskcluster-117.2.0-py3-none-any.whl", hash = "sha256:a2b9aa57bf655495947b7d7db759a40b9895adf59b40c28f059dd7088072e01a", size = 152455, upload-time = "2026-11-26T10:15:21.468Z" },
 ]
 
 [[package]]
