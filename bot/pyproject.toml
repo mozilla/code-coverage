@@ -11,7 +11,7 @@ license = "MPL-2.0"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
-    "google-cloud-storage==3.17.1",
+    "google-cloud-storage==3.17.2",
     "libmozdata==0.2.20",
     "orjson==3.13.0",
     "pytz==2026.6",
