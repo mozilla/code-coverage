@@ -1,4 +1,4 @@
-FROM python:3.15.1-slim
+FROM python:3.16.0a2-slim
 
 COPY --from=ghcr.io/astral-sh/uv:latest /uv /bin/uv
 ENV UV_COMPILE_BYTECODE=1 \
