@@ -63,10 +63,7 @@ def download_artifact(artifact_path: str, task_id: str, artifact_name: str) -> N
     if os.path.exists(artifact_path):
         return
 
-    # Build artifact public url
-    # Use un-authenticated Taskcluster client to avoid taskcluster-proxy rewrite issue
-    # https://github.com/taskcluster/taskcluster-proxy/issues/44
-    queue = taskcluster.Queue({"rootUrl": "https://firefox-ci-tc.services.mozilla.com"})
+    queue = taskcluster_config.get_service("queue")
     url = queue.buildUrl("getLatestArtifact", task_id, artifact_name)
     logger.debug("Downloading artifact", url=url)
 
