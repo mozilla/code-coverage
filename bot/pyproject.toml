@@ -20,7 +20,7 @@ dependencies = [
     "structlog==26.1.0",
     "taskcluster==117.0.0",
     "tenacity==9.2.1",
-    "tqdm==4.70.1",
+    "tqdm==4.70.2",
 ]
 
 [project.urls]
